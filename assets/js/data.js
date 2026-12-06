@@ -71,19 +71,6 @@ window.QS = [
  },
  {
   "gd": 1,
-  "lv": "M3",
-  "q": "Một giáo viên mầm non thiết kế hoạt động kể chuyện “Tuổi thơ Bác Hồ”, muốn chọn chi tiết thể hiện ảnh hưởng của người mẹ đối với nhân cách của Bác. Chi tiết nào phù hợp nhất?",
-  "o": [
-   "Đức tính nhân hậu, đảm đang, giàu đức hy sinh của bà Hoàng Thị Loan",
-   "Tư tưởng thân dân, lấy dân làm hậu thuẫn của cụ Nguyễn Sinh Sắc",
-   "Truyền thống anh hùng của Mai Thúc Loan, Nguyễn Biểu, Đặng Dung nơi quê nhà",
-   "Ý chí vượt khó, kiên trì học tập để đỗ Phó bảng của thân phụ"
-  ],
-  "a": 0,
-  "ref": "Giáo trình, Chương 1, mục 2.1"
- },
- {
-  "gd": 1,
   "lv": "M4",
   "q": "Nguyễn Tất Thành khâm phục các bậc tiền bối như Phan Bội Châu, Phan Chu Trinh, Hoàng Hoa Thám nhưng đã tự định ra hướng đi mới. Đánh giá nào đúng nhất về ý nghĩa của lựa chọn đó?",
   "o": [
